@@ -1,0 +1,16 @@
+{
+  "name": "github-domain-osint",
+  "version": "1.0.0",
+  "description": "Public GitHub and GitLab CTI OSINT CLI",
+  "main": "github-osint.js",
+  "scripts": {
+    "test": "node --test",
+    "test:live": "node --test test/live.gitlab.test.js",
+    "github": "node github-osint.js",
+    "gitlab": "node gitlab-osint.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
